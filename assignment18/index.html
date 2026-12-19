@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Admission Form</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Welcome to ABC College</h1>
+    <nav aria-label="Primary navigation">
+      <a href="#college-details">College Details</a> |
+      <a href="#admission-form">Admission Form</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="college-details">
+      <h2>College Details</h2>
+      <h3>Available Courses</h3>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Eligibility</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech</td>
+            <td>4 Years</td>
+            <td>10+2</td>
+          </tr>
+          <tr>
+            <td>BCA</td>
+            <td>3 Years</td>
+            <td>10+2</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="admission-form">
+      <h2>Apply for Admission</h2>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <p>
+            <label for="fullname">Full Name *</label><br />
+            <input type="text" id="fullname" name="fullname" required />
+          </p>
+
+          <p>
+            <label for="email">Email *</label><br />
+            <input type="email" id="email" name="email" required />
+          </p>
+
+          <p>
+            <label for="mobile">Mobile Number *</label><br />
+            <input
+              type="tel"
+              id="mobile"
+              name="mobile"
+              pattern="[0-9]{10}"
+              maxlength="10"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="dob">Date of Birth *</label><br />
+            <input type="date" id="dob" name="dob" required />
+            <small>dd-mm-yyyy</small>
+          </p>
+
+          <p>
+            <label for="gender">Gender</label><br />
+            <select id="gender" name="gender">
+              <option value="">Choose</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Academic Information</legend>
+
+          <p>
+            <label for="course">Course *</label><br />
+            <select id="course" name="course" required>
+              <option value="">Select course</option>
+              <option value="B.Tech">B.Tech</option>
+              <option value="BCA">BCA</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="percentage">12th Percentage *</label><br />
+            <input
+              type="number"
+              id="percentage"
+              name="percentage"
+              min="0"
+              max="100"
+              step="0.01"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="address">Address</label><br />
+            <textarea id="address" name="address" rows="4" cols="40"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit Application</button>
+          <button type="reset">Reset Form</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 ABC College | Contact:
+      <a href="mailto:admission@example.com">admission@example.com</a>
+    </p>
+  </footer>
+</body>
+</html> 

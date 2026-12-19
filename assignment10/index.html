@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multimedia in HTML</title>
+</head>
+<body>
+  <h1>Multimedia in HTML</h1>
+
+  <h2>Image</h2>
+  <figure>
+    <img src="https://via.placeholder.com/400x200" alt="Sample image" />
+    <figcaption>Sample image</figcaption>
+  </figure>
+
+  <h2>Video</h2>
+  <video width="400" controls>
+    <source src="sample.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <h2>Audio</h2>
+  <audio controls>
+    <source src="sample.mp3" type="audio/mpeg" />
+    Your browser does not support the audio tag.
+  </audio>
+
+  <h2>YouTube Video</h2>
+  <iframe
+    width="400"
+    height="225"
+    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+    title="YouTube video player"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+  ></iframe>
+
+  <p>Place <code>sample.mp4</code> and <code>sample.mp3</code> in this folder to test local media.</p>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accessible Student Page</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Accessible Student Page</h1>
+    <nav aria-label="Primary navigation">
+      <a href="#main-content">Main</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <figure>
+        <img
+          src="https://via.placeholder.com/200x200"
+          alt="Placeholder portrait of a student"
+        />
+      </figure>
+      <p>Hello! I am a student learning HTML.</p>
+      <a href="#contact">Read More</a>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>
+        Contact: <a href="mailto:student@example.com">student@example.com</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
