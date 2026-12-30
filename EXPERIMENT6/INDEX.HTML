@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy - E-commerce</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f9;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 25px;
+        }
+
+        .product {
+            width: 300px;
+            height: 400px;
+            margin: 30px auto;
+            padding: 15px;
+            border: 2px solid #ddd;
+            background-color: white;
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+        }
+
+        h3 {
+            color: #222;
+        }
+
+        p {
+            color: gray;
+            font-size: 14px;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #0875d1;
+            color: white;
+            width: 100%;
+            padding: 12px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    ShopEasy
+</header>
+
+<div class="product">
+
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+         alt="Classic Cotton T-Shirt">
+
+    <h3>Classic Cotton T-Shirt</h3>
+
+    <p>
+        Soft, breathable cotton.
+        Regular fit. Available in multiple colors.
+    </p>
+
+    <p class="price">
+        ₹799 <del>₹1,499</del>
+    </p>
+
+    <button onclick="alert('Product Added to Cart!')">
+        Add to Cart
+    </button>
+
+</div>
+
+</body>
+</html>
+
