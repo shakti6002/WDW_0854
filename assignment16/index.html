@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback Form</title>
+</head>
+<body>
+  <h1>Feedback Form</h1>
+
+  <form action="#" method="post">
+    <p>
+      <label for="course">Choose Course:</label><br />
+      <select id="course" name="course" required>
+        <option value="">Select</option>
+        <option value="html">HTML &amp; CSS</option>
+        <option value="js">JavaScript</option>
+        <option value="wdw">Web Designing Workshop</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="feedback">Your Feedback:</label><br />
+      <textarea id="feedback" name="feedback" rows="4" cols="40" required>very good</textarea>
+    </p>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="button" onclick="alert('Button clicked!')">Click Me</button>
+  </form>
+</body>
+</html>

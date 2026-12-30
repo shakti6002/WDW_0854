@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nested and Responsive Tables</title>
+  <style>
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+  </style>
+</head>
+<body>
+  <h1>Nested and Responsive Tables</h1>
+
+  <div class="table-responsive">
+    <table>
+      <caption>Student Details</caption>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Subjects</th>
+          <th>Contact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Aman</td>
+          <td>
+            <table>
+              <thead>
+                <tr>
+                  <th>Subject</th>
+                  <th>Marks</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>HTML</td>
+                  <td>85</td>
+                </tr>
+                <tr>
+                  <td>Java</td>
+                  <td>78</td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+          <td>aman@example.com</td>
+        </tr>
+        <tr>
+          <td>Riya</td>
+          <td>HTML, Java</td>
+          <td>riya@example.com</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
