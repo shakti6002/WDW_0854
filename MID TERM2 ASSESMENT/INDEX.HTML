@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            width: 400px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: navy;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            border: 1px solid gray;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        .gender {
+            margin-top: 8px;
+        }
+
+        .gender input {
+            width: auto;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 8px;
+            background-color: navy;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: royalblue;
+        }
+
+        .clear {
+            background-color: gray;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration Form</h2>
+    <hr>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter valid email address" required>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Gender:</label>
+        <div class="gender">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <label>Course:</label>
+        <select>
+            <option>-- Select Course --</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>MCA</option>
+        </select>
+
+        <label>Course:</label>
+        <input type="tel" placeholder="Enter Course">
+
+        <button type="submit">Register</button>
+        <button type="reset" class="clear">Clear</button>
+
+    </form>
+
+    <hr>
+    <footer>
+        © 2026 Student Registration Portal
+    </footer>
+
+</div>
+
+</body>
+</html>
