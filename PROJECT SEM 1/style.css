@@ -1,0 +1,290 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f1f3f6;
+}
+
+/* Header */
+header {
+    background-color: #172337;
+    color: white;
+    padding: 18px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: #ff9f43;
+    font-size: 28px;
+}
+
+header input {
+    width: 45%;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Navigation */
+nav {
+    background-color: white;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+nav a {
+    text-decoration: none;
+    color: #172337;
+    margin: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff9f43;
+}
+
+/* Banner */
+.banner {
+    background: linear-gradient(120deg, #172337, #426b95);
+    color: white;
+    margin: 20px;
+    padding: 65px 45px;
+    border-radius: 10px;
+}
+
+.banner h1 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.banner p {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+button {
+    background-color: #ff9f43;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ffb66d;
+}
+
+/* Offers */
+.offers {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: white;
+    margin: 20px;
+    padding: 22px;
+    border-radius: 8px;
+    gap: 15px;
+}
+
+.offers div {
+    text-align: center;
+}
+
+.offers h3 {
+    color: #172337;
+    margin-bottom: 8px;
+}
+
+.offers p {
+    color: gray;
+}
+
+/* Headings */
+.heading {
+    color: #172337;
+    margin: 25px;
+    font-size: 24px;
+}
+
+/* Categories */
+.categories {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.categories a {
+    text-decoration: none;
+    color: #172337;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.categories span {
+    font-size: 35px;
+}
+
+.categories p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.categories a:hover {
+    color: #ff9f43;
+}
+
+/* Product Section */
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+/* Product Cards */
+.card {
+    background-color: white;
+    width: 230px;
+    margin: 12px;
+    padding: 18px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #bbb;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 12px 0;
+    color: #172337;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.rating {
+    color: #e99b19;
+    margin: 12px 0;
+}
+
+.price {
+    color: #16834a !important;
+    font-size: 21px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    margin: 8px;
+}
+
+.card button {
+    margin-top: 12px;
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: #172337;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 30px;
+}
+
+footer h2 {
+    color: #ff9f43;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 12px;
+}
+
+.footer-links {
+    margin: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    header {
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    header input {
+        width: 100%;
+        order: 2;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .banner {
+        padding: 35px 20px;
+    }
+
+    .banner h1 {
+        font-size: 28px;
+    }
+
+    .categories {
+        gap: 20px;
+    }
+
+    .card {
+        width: 42%;
+        margin: 8px;
+    }
+
+    .footer-links a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
